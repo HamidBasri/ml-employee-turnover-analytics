@@ -1,0 +1,10 @@
+screenshots/*
+data/*
+
+*.zip
+*.tar.gz
+*.tar.bz2
+*.gz
+*.tgz
+*.7z
+
