@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Status-Complete-2ea44f?style=for-the-badge"/>
 
-`<br/><br/>`
+<br/><br/>
 
 # Employee Turnover Analytics
 
@@ -184,12 +184,50 @@ After training, every employee in the test set receives a turnover probability f
 
 <div align="center">
 
-| Zone           | Score | Count | Recommended Action                                                                                                                                       |
-| :------------- | :----: | :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🟢 Safe        | < 20% | 2,170 | No urgent action needed. Keep people engaged through regular check-ins, recognition, and career development conversations.                               |
-| 🟡 Low Risk    | 20-60% |  125  | Worth watching closely. Early 1-on-1s, a workload review, and some clarity on the growth path can prevent things from drifting further.                  |
-| 🟠 Medium Risk | 60-90% |  57  | Time to act. Role adjustments, mentorship, a frank look at compensation, and a clear promotion timeline can still turn this around.                      |
-| 🔴 High Risk   | > 90% |  648  | Move fast. Bring in leadership, make a direct retention offer, and start succession planning in parallel because not every conversation ends with a yes. |
+<table style="border-collapse:collapse; width:auto;">
+  <tr>
+    <th style="padding:4px 6px; text-align:left; white-space:nowrap; min-width:210px;">Zone</th>
+    <th style="padding:4px 6px; text-align:left; white-space:nowrap; min-width:80px;">Score</th>
+    <th style="padding:4px 6px; text-align:right; white-space:nowrap;">Count</th>
+    <th style="padding:4px 6px; text-align:left;">Recommended Action</th>
+  </tr>
+
+  <tr>
+    <td style="padding:4px 6px; white-space:nowrap; min-width:210px;">🟢 Safe</td>
+    <td style="padding:4px 6px; white-space:nowrap; min-width:80px;">&lt;20%</td>
+    <td style="padding:4px 6px; text-align:right;">2,170</td>
+    <td style="padding:4px 6px;">
+      No urgent action needed. Keep people engaged through regular check-ins, recognition, and career development conversations.
+    </td>
+  </tr>
+
+  <tr>
+    <td style="padding:4px 6px; white-space:nowrap; min-width:210px;">🟡 Low Risk</td>
+    <td style="padding:4px 6px; white-space:nowrap; min-width:80px;">20–60%</td>
+    <td style="padding:4px 6px; text-align:right;">125</td>
+    <td style="padding:4px 6px;">
+      Worth watching closely. Early 1-on-1s, a workload review, and clarity on the growth path can prevent things from drifting further.
+    </td>
+  </tr>
+
+  <tr>
+    <td style="padding:4px 6px; white-space:nowrap; min-width:210px;">🟠 Medium Risk</td>
+    <td style="padding:4px 6px; white-space:nowrap; min-width:80px;">60–90%</td>
+    <td style="padding:4px 6px; text-align:right;">57</td>
+    <td style="padding:4px 6px;">
+      Time to act. Role adjustments, mentorship, a frank look at compensation, and a clear promotion timeline can still turn this around.
+    </td>
+  </tr>
+
+  <tr>
+    <td style="padding:4px 6px; white-space:nowrap; min-width:210px;">🔴 High Risk</td>
+    <td style="padding:4px 6px; white-space:nowrap; min-width:80px;">&gt;90%</td>
+    <td style="padding:4px 6px; text-align:right;">648</td>
+    <td style="padding:4px 6px;">
+      Move fast. Bring in leadership, make a direct retention offer, and start succession planning in parallel because not every conversation ends with yes.
+    </td>
+  </tr>
+</table>
 
 </div>
 
